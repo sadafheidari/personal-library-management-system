@@ -1,0 +1,12 @@
+Suggested GitHub Topics
+
+python
+python-project
+beginner-python
+json
+cli
+command-line
+library-management
+file-handling
+git
+github

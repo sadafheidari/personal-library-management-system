@@ -1,0 +1,24 @@
+SCREENSHOT GUIDE
+
+1. Run the program in PyCharm.
+2. Add at least two books.
+3. Choose option 2 to display all books.
+4. Make sure the menu and book details are visible.
+5. Take a screenshot using Windows Snipping Tool.
+6. Save the image with this exact name:
+
+program-demo.png
+
+7. Inside your project, create a folder named:
+
+images
+
+8. Place program-demo.png inside the images folder.
+
+Final location:
+
+images/program-demo.png
+
+The README already uses this path:
+
+![Personal Library Management System Demo](images/program-demo.png)
